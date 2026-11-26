@@ -1,0 +1,11 @@
+# Ignorar archivos compilados y temporales de C++
+*.exe
+*.o
+*.obj
+*.out
+*.pdb
+*.ilk
+
+# Ignorar configuraciones locales del editor
+.vscode/
+.vs/
